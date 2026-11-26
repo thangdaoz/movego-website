@@ -9,6 +9,8 @@ Key facts: iPhone only (iOS 16.4 or later), rated 12+, free to start, optional M
 - [Home](https://movegoimmersiveworkout.app/): what MOVEGO is, how it works, the six moves, play on a TV, progress and friends, privacy, free vs Plus, requirements, FAQ.
 - [Support](https://movegoimmersiveworkout.app/support.html): camera troubleshooting, subscriptions, deleting your data, contact email.
 - [Privacy Policy](https://movegoimmersiveworkout.app/privacy.html): what the app collects and why.
+- [How to play](https://movegoimmersiveworkout.app/how-to-play.html): setup in three steps, the six moves, tracking tips, safety.
+- [Camera workout game](https://movegoimmersiveworkout.app/camera-workout-game.html): how camera tracking works, what you need, camera vs wearable, price, limits.
 - [Terms of Use](https://movegoimmersiveworkout.app/terms.html): safety, accounts, coins and energy, subscriptions.
 
 ## Optional

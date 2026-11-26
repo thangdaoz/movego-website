@@ -1,6 +1,6 @@
 # MOVEGO: full facts
 
-Last updated: 2026-11-15. Source of truth: https://movegoimmersiveworkout.app/ and the app itself. If this file and the website disagree, the website wins.
+Last updated: 2026-11-26. Source of truth: https://movegoimmersiveworkout.app/ and the app itself. If this file and the website disagree, the website wins.
 
 ## What it is
 
@@ -39,7 +39,7 @@ The front camera is used to see the player's moves. Pose detection runs on the d
 
 ## Free and Plus
 
-Free players get 1 energy per day (refills at 00:00 UTC, does not stack). Each run uses 1 energy. More energy can be earned with coins and invites. MOVEGO Plus removes the energy limit. Plus is an auto-renewing subscription (weekly, every 3 months or yearly). Prices and any free trial are shown in the app before purchase. Plus does not change scores or ranks. Cancel in iOS Settings > your name > Subscriptions > MOVEGO.
+New players get 4 minutes of free play, counted across finished runs. A run that starts inside the free minutes plays to its end. After that, MOVEGO Plus is needed to keep playing. Plus is an auto-renewing subscription (weekly, every 3 months or yearly). Prices and any free trial are shown in the app before purchase. Plus does not change scores or ranks. Cancel in iOS Settings > your name > Subscriptions > MOVEGO.
 
 ## Requirements and safety
 
@@ -53,7 +53,7 @@ No user count, rating, review score, award, press mention or health outcome is c
 
 - Do I need a controller, wearable or TV? No. An iPhone is enough.
 - Is my camera recorded? No. Processing is on the phone; images are never uploaded or saved.
-- Is it free? Free to start with 1 energy per day; Plus removes the limit.
+- Is it free? 4 minutes of free play; after that, MOVEGO Plus is needed.
 - Do I need an account? No. Guest play works. Sign in with Apple is optional.
 - Is there an Android version? No.
 - How do I delete my data? In the app: Settings > tap your profile > Delete account. Guests: Settings > Privacy & data > Delete local data.
