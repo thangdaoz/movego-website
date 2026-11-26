@@ -158,12 +158,28 @@
       var d = video.duration || 0;
       video.classList.toggle("fading", d > 0 && video.currentTime > d - 0.7);
     });
-    video.src = video.getAttribute(phone ? "data-src-tall" : "data-src-wide");
-    var p = video.play();
-    if (p && p.catch) p.catch(function () {});
+    // Start the clip only after the page has loaded and the main thread is idle, so decoding it does not
+    // block the first taps (Lighthouse 26/11: a 2.5 s long task when it started at once). Skip it on Save-Data.
+    var conn = navigator.connection || {};
+    var started = false;
+    var start = function () {
+      if (started) return;
+      started = true;
+      video.src = video.getAttribute(phone ? "data-src-tall" : "data-src-wide");
+      var p = video.play();
+      if (p && p.catch) p.catch(function () {});
+    };
+    var later = function () {
+      if (conn.saveData || /2g/.test(conn.effectiveType || "")) return;
+      if ("requestIdleCallback" in window) requestIdleCallback(start, { timeout: 4000 });
+      else setTimeout(start, 1500);
+    };
+    if (doc.readyState === "complete") later();
+    else window.addEventListener("load", later, { once: true });
     if ("IntersectionObserver" in window) {
       new IntersectionObserver(function (entries) {
         entries.forEach(function (en) {
+          if (!started) return;
           if (en.isIntersecting) { var q = video.play(); if (q && q.catch) q.catch(function () {}); }
           else video.pause();
         });
